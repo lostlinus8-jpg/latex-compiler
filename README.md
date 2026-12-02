@@ -13,4 +13,3 @@ A single-file, responsive, Overleaf-like LaTeX editor and PDF compiler built as 
 
 ## Usage
 Open `index.html` directly in your browser or visit the GitHub Pages site once enabled.
-https://lostlinus8-jpg.github.io/latex-compiler/
